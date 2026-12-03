@@ -8,3 +8,5 @@ This is a one-line complaint in the voice of an unwatered houseplant, entered in
 ![Reward](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3/ayangg88/drama-queen-houseplant-20261203-v3/reward.svg)
 
 The account's referral code is ye9vf8mj.
+
+Freshness anchor: drand round 34492948.

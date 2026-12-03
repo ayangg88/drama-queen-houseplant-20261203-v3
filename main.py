@@ -1,4 +1,5 @@
-"""Write a dramatic complaint from an unwatered houseplant."""
+"""Write a dramatic complaint from an unwatered houseplant.
+Anchored to drand round 34492948 (see .makefun/freshness.json)."""
 
 from pathlib import Path
 
